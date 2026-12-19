@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shubham4518/Leetcode_data/tree/master/0001-two-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shubham4518/Leetcode_data/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shubham4518/Leetcode_data/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
@@ -14,6 +15,7 @@
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shubham4518/Leetcode_data/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shubham4518/Leetcode_data/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
 | ------- |
@@ -38,4 +40,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shubham4518/Leetcode_data/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shubham4518/Leetcode_data/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
