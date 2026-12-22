@@ -12,12 +12,14 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shubham4518/Leetcode_data/tree/master/0001-two-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shubham4518/Leetcode_data/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shubham4518/Leetcode_data/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shubham4518/Leetcode_data/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -27,6 +29,7 @@
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shubham4518/Leetcode_data/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -52,4 +55,12 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/shubham4518/Leetcode_data/tree/master/2104-sum-of-subarray-ranges) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
