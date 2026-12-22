@@ -63,4 +63,20 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/shubham4518/Leetcode_data/tree/master/0104-maximum-depth-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/shubham4518/Leetcode_data/tree/master/0104-maximum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/shubham4518/Leetcode_data/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/shubham4518/Leetcode_data/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
