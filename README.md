@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shubham4518/Leetcode_data/tree/master/0001-two-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/shubham4518/Leetcode_data/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
@@ -19,6 +20,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shubham4518/Leetcode_data/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shubham4518/Leetcode_data/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shubham4518/Leetcode_data/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/shubham4518/Leetcode_data/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
@@ -38,6 +40,7 @@
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shubham4518/Leetcode_data/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/shubham4518/Leetcode_data/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shubham4518/Leetcode_data/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Prefix Sum
 |  |
