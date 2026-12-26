@@ -8,12 +8,14 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shubham4518/Leetcode_data/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/shubham4518/Leetcode_data/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shubham4518/Leetcode_data/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3842-toggle-light-bulbs](https://github.com/shubham4518/Leetcode_data/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shubham4518/Leetcode_data/tree/master/0001-two-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/shubham4518/Leetcode_data/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/shubham4518/Leetcode_data/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -62,6 +64,7 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/shubham4518/Leetcode_data/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -90,4 +93,8 @@
 | [0101-symmetric-tree](https://github.com/shubham4518/Leetcode_data/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shubham4518/Leetcode_data/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/shubham4518/Leetcode_data/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/shubham4518/Leetcode_data/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
