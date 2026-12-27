@@ -24,6 +24,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shubham4518/Leetcode_data/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/shubham4518/Leetcode_data/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubham4518/Leetcode_data/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/shubham4518/Leetcode_data/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -97,4 +98,9 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/shubham4518/Leetcode_data/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shubham4518/Leetcode_data/tree/master/3894-traffic-signal-color) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/shubham4518/Leetcode_data/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
